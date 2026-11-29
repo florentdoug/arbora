@@ -4,6 +4,21 @@
 
 All notable changes to Arbora. Version numbers follow major.minor.patch: a new feature bumps the second number, a fix bumps the third.
 
+## [1.5.1] - 2026-11-28
+
+### Fixed
+
+- **GEDCOM import from Heredis and other software** ([#3](https://github.com/florentdoug/arbora/issues/3)):
+  - **Place coordinates** (`MAP`, `LATI`, `LONG`) are now kept. The Map places them directly, without looking them up online.
+  - **Photos and documents** referred to by the file are no longer ignored. Separate media records (`@M1@`), media on events and on families are read too. After the import, a window asks for the media folder exported with the GEDCOM (browsers cannot read a file from its path on their own) and attaches each file by its name: main photo reduced as usual, other images and PDFs added to the record, with a summary of files not found or too large. Also available later from Checks.
+  - **Places** no longer keep postal or INSEE codes and repeated parts when the GEDCOM header describes them (« Paris, 75056, Paris, Île-de-France, FRANCE » becomes « Paris, Île-de-France, FRANCE »). A subdivision goes first.
+- **GEDCOM export**: known place coordinates are written under each place.
+
+### Added
+
+- **« GEDCOM with media (.zip) » export** (Export, Save the data): the .ged file and a `Medias` folder with all photos and documents, each linked to its person with its title, and the main photo marked (`_PRIM`). Unzip it, then import the .ged into Heredis or other software (Heredis asks where the media are: point to the `Medias` folder). The plain GEDCOM export now warns when it leaves attached media out.
+- **Main photos at the size of your choice**, up to the original, like the other images: when attaching media after a GEDCOM import (original by default) and when adding a photo to a record. The tree and lists show a thumbnail made on the fly (not stored), so a large photo does not slow them down. Full size is kept for zoom, PDFs, the family book and the gallery. « Lighten images » can still reduce them later.
+
 ## [1.5.0] - 2026-11-15
 
 ### Added
@@ -243,6 +258,21 @@ First public release.
 [English](#changelog--journal-des-versions) · **Français**
 
 Toutes les évolutions notables d’Arbora. Les numéros suivent le format majeur.mineur.correctif : une nouveauté fait monter le deuxième chiffre, une correction le troisième.
+
+## [1.5.1] - 2026-11-28
+
+### Corrigé
+
+- **Import GEDCOM depuis Heredis et d’autres logiciels** ([#3](https://github.com/florentdoug/arbora/issues/3)) :
+  - **Coordonnées des lieux** (`MAP`, `LATI`, `LONG`) reprises. La Carte les place directement, sans recherche en ligne.
+  - **Photos et documents** cités par le fichier ne sont plus ignorés. Les fiches médias à part (`@M1@`), les médias des événements et des familles sont lus aussi. Après l’import, une fenêtre demande le dossier des médias exporté avec le GEDCOM (le navigateur ne peut pas lire seul un fichier à partir de son chemin) et joint chaque fichier d’après son nom : photo principale réduite comme d’habitude, autres images et PDF ajoutés à la fiche, avec un bilan des fichiers introuvables ou trop lourds. Aussi disponible plus tard depuis Vérifications.
+  - **Lieux** sans le code postal ou INSEE ni les parties répétées quand l’en-tête du GEDCOM les décrit (« Paris, 75056, Paris, Île-de-France, FRANCE » devient « Paris, Île-de-France, FRANCE »). Une subdivision passe en tête.
+- **Export GEDCOM** : les coordonnées connues sont écrites sous chaque lieu.
+
+### Ajouté
+
+- **Export « GEDCOM avec médias (.zip) »** (Exporter, Sauvegarder les données) : le fichier .ged et un dossier `Medias` avec toutes les photos et tous les documents, chacun rattaché à sa personne avec son titre, et la photo principale marquée (`_PRIM`). On décompresse le .zip, puis on importe le .ged dans Heredis ou un autre logiciel (Heredis demande où sont les médias : indiquer le dossier `Medias`). L’export GEDCOM simple prévient désormais s’il laisse des médias de côté.
+- **Photos principales à la taille choisie**, jusqu’à l’originale, comme les autres images : en joignant les médias après un import GEDCOM (originale par défaut) et en ajoutant une photo à une fiche. L’arbre et les listes affichent une miniature calculée à la volée (non stockée), une grande photo ne les ralentit donc pas. La pleine taille sert au zoom, aux PDF, au livre de famille et à la galerie. « Alléger les images » permet toujours de réduire plus tard.
 
 ## [1.5.0] - 2026-11-15
 

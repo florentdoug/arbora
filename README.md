@@ -57,6 +57,11 @@ Your tree lives inside the file: save it, back it up, send it to your family. Ar
 - **Open.** GEDCOM and JSON import and export, six languages, light and dark themes. Your tree is never locked in.
 - **Durable.** No subscription, no installation. The file will still open in twenty years.
 
+## New in 1.5.1
+
+- **Better GEDCOM import from Heredis and other software**: place coordinates kept, photos and documents attached from the media folder, places without codes.
+- **GEDCOM with media (.zip)** export, and main photos at the size of your choice up to the original.
+
 ## New in 1.5.0
 
 - **Smoother wheel zoom** and faster Map.
@@ -205,6 +210,11 @@ Ton arbre vit dans le fichier : enregistre-le, sauvegarde-le, envoie-le à ta fa
 - **Complet.** Arbre, fiche, sablier, éventail, frise, carte, galerie, statistiques, vérifications, livre de famille en PDF.
 - **Ouvert.** Import et export GEDCOM et JSON, six langues, thème clair et sombre. Ton arbre n’est jamais enfermé.
 - **Durable.** Pas d’abonnement, pas d’installation. Le fichier s’ouvrira encore dans vingt ans.
+
+## Nouveau en 1.5.1
+
+- **Import GEDCOM amélioré depuis Heredis et d’autres logiciels** : coordonnées des lieux reprises, photos et documents joints depuis le dossier des médias, lieux sans codes.
+- **Export GEDCOM avec médias (.zip)**, et photos principales à la taille choisie jusqu’à l’originale.
 
 ## Nouveau en 1.5.0
 
