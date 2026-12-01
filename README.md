@@ -57,6 +57,12 @@ Your tree lives inside the file: save it, back it up, send it to your family. Ar
 - **Open.** GEDCOM and JSON import and export, six languages, light and dark themes. Your tree is never locked in.
 - **Durable.** No subscription, no installation. The file will still open in twenty years.
 
+## New in 1.6.0
+
+- **Documents linked to events**: under each birth, baptism, death and marriage, the documents that prove it. GEDCOM import and export keep the link.
+- **Gallery**: records apart from life photos, chronological order, and « All their images, by date » for one person.
+- **Sub-places** (church, street, cemetery) with their own coordinates, attached to their town. Existing coordinates are kept.
+
 ## New in 1.5.1
 
 - **Better GEDCOM import from Heredis and other software**: place coordinates kept, photos and documents attached from the media folder, places without codes.
@@ -210,6 +216,12 @@ Ton arbre vit dans le fichier : enregistre-le, sauvegarde-le, envoie-le à ta fa
 - **Complet.** Arbre, fiche, sablier, éventail, frise, carte, galerie, statistiques, vérifications, livre de famille en PDF.
 - **Ouvert.** Import et export GEDCOM et JSON, six langues, thème clair et sombre. Ton arbre n’est jamais enfermé.
 - **Durable.** Pas d’abonnement, pas d’installation. Le fichier s’ouvrira encore dans vingt ans.
+
+## Nouveau en 1.6.0
+
+- **Documents rattachés aux événements** : sous chaque naissance, baptême, décès et mariage, les documents qui le prouvent. L’import et l’export GEDCOM gardent le lien.
+- **Galerie** : les actes à part des photos de la vie, l’ordre chronologique, et « Toutes ses images, par date » pour une personne.
+- **Sous-lieux** (église, rue, cimetière) avec leurs propres coordonnées, rattachés à leur commune. Les coordonnées existantes sont reprises.
 
 ## Nouveau en 1.5.1
 

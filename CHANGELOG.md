@@ -4,6 +4,23 @@
 
 All notable changes to Arbora. Version numbers follow major.minor.patch: a new feature bumps the second number, a fix bumps the third.
 
+## [1.6.0] - 2026-11-30
+
+### Added
+
+- **Documents linked to events** (ideas from [#3](https://github.com/florentdoug/arbora/issues/3), tracked in [#5](https://github.com/florentdoug/arbora/issues/5)): each document can be linked to the birth, baptism, death or a marriage with the new tag button in the Documents part, which also sets its kind and its date. Under each event of the record, « Documents that prove it » lists them, and the event shows how many there are. For a marriage, the documents of both spouses are listed.
+- **Documents part**: the event and the date of each document appear on its line, and marriage documents attached to the spouse’s record are listed too.
+- **GEDCOM import keeps the event of each media**: files placed under a birth, baptism, death, burial, marriage or on the union itself stay linked to that event once the media folder is attached. The GEDCOM and « GEDCOM with media (.zip) » exports put them back under their event.
+- **Gallery: Records tab**, separate from life photos. The kind is found automatically (linked to an event or named like a record: record, other image: life photo) and can be changed for each document.
+- **Gallery: chronological order** with a « By person » or « Chronological » switch, kept for next time. In the record, **« All their images, by date »** opens the gallery with only this person: photos, records and documents from the oldest to the most recent. The date comes from the document, or else from the linked event. No file naming rule is needed.
+- **Sub-places with their own coordinates**: a church, a street, a cemetery, a hospital or a farm written before its town (« Église Saint-Pierre, Lyon, France ») is now a place of its own, attached to its town. Two churches with the same name in two towns no longer share a position. Without a precise position, the sub-place uses its town’s position (marked ≈ in the places table).
+- **Existing coordinates kept**: a position already saved for a sub-place moves to it when its full name tells which town it belongs to, or when only one town is possible.
+- **Map: edit the coordinates of any place** with the new pin button in the « All places » table: search, type them, or take the town’s position. A box marks a district or a hamlet as a sub-place of its town. Heredis subdivisions are recognised on import.
+
+### Changed
+
+- **GEDCOM export** writes only precise positions, not the town’s position borrowed by a sub-place.
+
 ## [1.5.1] - 2026-11-28
 
 ### Fixed
@@ -258,6 +275,23 @@ First public release.
 [English](#changelog--journal-des-versions) · **Français**
 
 Toutes les évolutions notables d’Arbora. Les numéros suivent le format majeur.mineur.correctif : une nouveauté fait monter le deuxième chiffre, une correction le troisième.
+
+## [1.6.0] - 2026-11-30
+
+### Ajouté
+
+- **Documents rattachés aux événements** (idées de [#3](https://github.com/florentdoug/arbora/issues/3), suivies dans [#5](https://github.com/florentdoug/arbora/issues/5)) : chaque document peut être relié à la naissance, au baptême, au décès ou à un mariage avec le nouveau bouton étiquette de la partie Documents, qui règle aussi sa nature et sa date. Sous chaque événement de la fiche, « Documents qui le prouvent » les liste, et l’événement affiche leur nombre. Pour un mariage, les documents des deux conjoints sont listés.
+- **Partie Documents** : l’événement et la date de chaque document s’affichent sur sa ligne, et les documents de mariage joints à la fiche du conjoint sont listés aussi.
+- **L’import GEDCOM garde l’événement de chaque média** : les fichiers placés sous une naissance, un baptême, un décès, une inhumation, un mariage ou sur l’union elle-même restent rattachés à cet événement une fois le dossier des médias joint. Les exports GEDCOM et « GEDCOM avec médias (.zip) » les remettent sous leur événement.
+- **Galerie : onglet Actes**, séparé des photos de la vie. La nature est trouvée automatiquement (rattaché à un événement ou nommé comme un acte : acte, autre image : photo de la vie) et se change pour chaque document.
+- **Galerie : ordre chronologique** avec un choix « Par personne » ou « Chronologique », gardé pour la fois suivante. Dans la fiche, **« Toutes ses images, par date »** ouvre la galerie avec seulement cette personne : photos, actes et documents du plus ancien au plus récent. La date vient du document, sinon de l’événement rattaché. Aucune règle de nom de fichier n’est nécessaire.
+- **Sous-lieux avec leurs propres coordonnées** : une église, une rue, un cimetière, un hôpital ou une ferme écrits avant leur commune (« Église Saint-Pierre, Lyon, France ») sont désormais des lieux à part entière, rattachés à leur commune. Deux églises du même nom dans deux communes ne partagent plus la même position. Sans position précise, le sous-lieu prend celle de sa commune (marquée ≈ dans le tableau des lieux).
+- **Coordonnées existantes reprises** : une position déjà enregistrée pour un sous-lieu lui est rendue quand son nom complet indique sa commune, ou quand une seule commune est possible.
+- **Carte : modifier les coordonnées de n’importe quel lieu** avec le nouveau bouton épingle du tableau « Tous les lieux » : chercher, les saisir, ou reprendre la position de la commune. Une case marque un quartier ou un hameau comme sous-lieu de sa commune. Les subdivisions Heredis sont reconnues à l’import.
+
+### Modifié
+
+- **Export GEDCOM** : seules les positions précises sont écrites, pas la position de la commune empruntée par un sous-lieu.
 
 ## [1.5.1] - 2026-11-28
 
