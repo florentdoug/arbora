@@ -28,6 +28,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ko-fi.com/florentdoug"><img src="docs/coffee-en.svg" alt="Buy me a coffee on Ko-fi" height="56"></a>
+</p>
+
+<p align="center">
   <a href="https://florentdoug.github.io/arbora/demo.html"><b>Try the online demo</b></a> · <a href="https://florentdoug.github.io/arbora/">Website</a> · <a href="https://github.com/florentdoug/arbora/releases">All versions</a>
 </p>
 
@@ -155,7 +159,9 @@ Use the **[Issues](https://github.com/florentdoug/arbora/issues/new/choose)** ta
 
 ## Support Arbora
 
-Arbora is free and will stay free. If you find it useful, you can buy its author a coffee on **[Ko-fi](https://ko-fi.com/florentdoug)**.
+Arbora is free and will stay free. If you find it useful, you can buy its author a coffee.
+
+<a href="https://ko-fi.com/florentdoug"><img src="docs/coffee-en.svg" alt="Buy me a coffee on Ko-fi" height="56"></a>
 
 ## License
 
@@ -185,6 +191,10 @@ Free software under the **GNU GPL v3** license: you can use, study, modify and s
 
 <p align="center">
   <a href="https://github.com/florentdoug/arbora/releases/latest/download/arbora.html"><img src="docs/telecharger-fr.svg" alt="Télécharger Arbora" height="56"></a>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/florentdoug"><img src="docs/coffee-fr.svg" alt="Offre-moi un café sur Ko-fi" height="56"></a>
 </p>
 
 <p align="center">
@@ -315,7 +325,9 @@ Onglet **[Issues](https://github.com/florentdoug/arbora/issues/new/choose)** ou 
 
 ## Soutenir Arbora
 
-Arbora est gratuit et le restera. Si l’outil t’est utile, tu peux offrir un café à son auteur sur **[Ko-fi](https://ko-fi.com/florentdoug)**.
+Arbora est gratuit et le restera. Si l’outil t’est utile, tu peux offrir un café à son auteur.
+
+<a href="https://ko-fi.com/florentdoug"><img src="docs/coffee-fr.svg" alt="Offre-moi un café sur Ko-fi" height="56"></a>
 
 ## Licence
 
