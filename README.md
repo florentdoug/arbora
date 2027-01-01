@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/florentdoug/arbora/releases/latest"><img src="https://img.shields.io/github/v/release/florentdoug/arbora?label=version&color=2e6b5f" alt="Latest version"></a>
+  <a href="https://github.com/florentdoug/arbora/releases"><img src="https://img.shields.io/github/downloads/florentdoug/arbora/total?label=downloads&color=2e6b5f" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/size-about%201%20MB-2e6b5f" alt="About 1 MB">
   <img src="https://img.shields.io/badge/languages-6-2e6b5f" alt="6 languages">
   <a href="#license"><img src="https://img.shields.io/badge/license-GPL%20v3-2e6b5f" alt="GPL v3"></a>
